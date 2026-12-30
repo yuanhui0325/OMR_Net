@@ -1,6 +1,6 @@
 # OMR_Net
 
-The code will be released soon
+The related paper has been published in IEEE Signal Processing Letters (2024). The SDU_SCICD2K dataset is provided below.
 
 ## Dataset: SDU_SCICD2K
 
@@ -16,7 +16,7 @@ The dataset can be downloaded here.
 Link：https://pan.baidu.com/s/1zw5IQIHRtMYuNHe1zE0IKQ 
 Code：8uwe
 
-- MPGA
+- MEGA
 https://mega.nz/file/SmwiHQxR#cuTuMlie-nahmh6lMm4iUtOoxCw3ECWRvm0ntm8yxNU
 
 
